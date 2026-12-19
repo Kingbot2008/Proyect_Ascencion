@@ -1,0 +1,21 @@
+.B_M {
+  background-color: #741fff;
+  box-shadow: 0 0 20px #da89ff;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.B_M:active {
+  transform: scale(0.95);
+}
+
+#Div_Misiones {
+  background-color: #8740ec;
+  margin: 10px;
+  padding: 10px;
+}

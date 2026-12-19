@@ -1,0 +1,31 @@
+/* Estilo base de cada jugador */
+.Fila_Leaderboard {
+  padding: 4px 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+/* 🥇 Primer lugar: oro */
+.Puesto_Oro {
+  background: linear-gradient(90deg, #594300, #d4af37, #594300);
+  border: 2px solid #ffd700;
+  color: #fff8d0;
+  font-weight: bold;
+}
+
+/* 🥈 Segundo lugar: plata */
+.Puesto_Plata {
+  background: linear-gradient(90deg, #454545, #c0c0c0, #454545);
+  border: 2px solid #e5e5e5;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* 🥉 Tercer lugar: bronce */
+.Puesto_Bronce {
+  background: linear-gradient(90deg, #542b16, #cd7f32, #542b16);
+  border: 2px solid #e6a16b;
+  color: #fff0e2;
+  font-weight: bold;
+}

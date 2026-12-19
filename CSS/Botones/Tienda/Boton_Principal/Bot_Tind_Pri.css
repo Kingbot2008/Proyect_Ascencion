@@ -1,0 +1,15 @@
+.B_T_G {
+  background-color: #073fb18a;
+  box-shadow: 0 0 20px #5be5ff;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.B_T_G:active {
+  transform: scale(0.95);
+}

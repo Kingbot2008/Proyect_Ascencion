@@ -1,0 +1,35 @@
+#B_Extenciones {
+  background-color: #8f28de;
+  color: #fff;
+  border: 1.5px solid #ff0;
+  box-shadow: 0 0 4px #ff0;
+  font-size: 18px;
+}
+#B_Extenciones:active {
+  transform: scale(0.95);
+}
+
+#B_Ext_Ma_Ba {
+  background-color: #af11e0;
+  color: #fff;
+  border: 1.5px solid #e21fed;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #ba14ed;
+  font-size: 18px;
+}
+#B_Ext_Ma_Av {
+  background-color: #4311e0;
+  color: #fff;
+  border: 1.5px solid #611fed;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #147fed;
+  font-size: 18px;
+}
+#B_Ext_Ma_Jr {
+  background-color: #11a0e0;
+  color: #fff;
+  border: 1.5px solid #1fedab;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #14b4ed;
+  font-size: 18px;
+}

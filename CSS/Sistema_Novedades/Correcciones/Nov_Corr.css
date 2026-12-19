@@ -1,0 +1,36 @@
+.det_Correcciones summary {
+  list-style: none;
+}
+.det_Correcciones summary::-webkit-details-marker {
+  display: none;
+}
+.det_Correcciones summary::before {
+  content: "[+]";
+  margin-right: 8px;
+  color: #6d28d9;
+
+  cursor: pointer;
+}
+.det_Correcciones[open] summary::before {
+  content: "[-]";
+  margin-right: 8px;
+  color: #f00;
+}
+
+.Correccion_1 {
+  border-color: #36dbef;
+  border-radius: 10px;
+  box-shadow: 0 0 25px #172bf2;
+
+  background-color: #229ceb7e;
+
+  margin: 15px;
+  padding: 15px;
+}
+.h3_corr_1 {
+  color: #0cdbcb;
+  text-shadow: 0 0 2px #50cff1;
+}
+.corr_1_text {
+  color: #88fbed;
+}

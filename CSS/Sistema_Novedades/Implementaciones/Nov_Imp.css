@@ -1,0 +1,52 @@
+.det_Implementaciones summary {
+  list-style: none;
+}
+.det_Implementaciones summary::-webkit-details-marker {
+  display: none;
+}
+.det_Implementaciones summary::before {
+  content: "[O]";
+  margin-right: 8px;
+  color: #6d28d9;
+
+  cursor: pointer;
+}
+.det_Implementaciones[open] summary::before {
+  content: "[ø]";
+  margin-right: 8px;
+  color: #f00;
+}
+.Implementacion_1 {
+  border-color: #02f320;
+  border-radius: 10px;
+  box-shadow: 0 0 25px #17f254;
+
+  background-color: #0051497e;
+
+  margin: 15px;
+  padding: 15px;
+}
+.h3_impl_1 {
+  color: #8bdb0c;
+  text-shadow: 0 0 2px #09eb9b;
+}
+.impl_1_text {
+  color: #31e71f;
+}
+.Implementacion_2 {
+  border-color: #efaf36;
+  border-radius: 10px;
+  box-shadow: 0 0 25px #f2df17;
+
+  background-color: #0051497e;
+
+  margin: 15px;
+  padding: 15px;
+}
+.h3_impl_2 {
+  color: #db830c;
+  text-shadow: 0 0 2px #f1cd50;
+}
+.impl_2_text {
+  color: #e76d1f;
+}

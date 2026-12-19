@@ -1,0 +1,15 @@
+.B_P_T {
+  background-color: #fc4;
+  box-shadow: 0 0 20px #cb3;
+  border: none;
+  border-radius: 8px;
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.B_P_T:active {
+  transform: scale(0.95);
+}

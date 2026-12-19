@@ -1,0 +1,51 @@
+#B_Mejoras {
+  background-color: #aa44e2;
+  color: #fff;
+  border: 1.5px solid #8ff;
+  box-shadow: 0 0 5px #fff;
+  font-size: 19px;
+}
+#B_Mejoras:active {
+  transform: scale(0.95);
+}
+
+.B_Mej_Mo_As {
+  background-color: #e0a511;
+  color: #fff;
+  border: 1.5px solid #1fe7ed;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #1440ed;
+  font-size: 18px;
+}
+#B_Mej_Mu_As {
+  background-color: #f46b14;
+  color: #fff;
+  border: 1.5px solid #d9ed1f;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #ffffff;
+  font-size: 18px;
+}
+.B_Mej_Mo_10_As {
+  background-color: #14da91;
+  color: #ffffff;
+  border: 1.5px solid #1feaed;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #ffffff;
+  font-size: 18px;
+}
+.B_Mej_Mo_25_Li {
+  background-color: #9fda14;
+  color: #000000;
+  border: 1.5px solid #eced1f;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #739823;
+  font-size: 18px;
+}
+.B_Mej_Ch_Obt {
+  background-color: #5014da;
+  color: #fff;
+  border: 1.5px solid #1fbeed;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #233798;
+  font-size: 18px;
+}

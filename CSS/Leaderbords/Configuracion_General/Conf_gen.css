@@ -1,0 +1,16 @@
+#Menu_leaderbords {
+  color: #fff;
+  background-color: #6316d9;
+  border: 1px solid #b86bff;
+  box-shadow: 0 0 8px #6316d9;
+  border-radius: 3px;
+  padding: 4px;
+  transition: transform 0.25s ease,
+            box-shadow 0.25s ease,
+            border-color 0.25s ease;
+}
+#Menu_leaderbords:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 15px #7c0bd3;
+  border-color: #8722f0;
+}

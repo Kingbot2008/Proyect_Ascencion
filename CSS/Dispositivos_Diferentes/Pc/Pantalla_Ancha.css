@@ -1,0 +1,33 @@
+@media (min-width: 700px) {
+
+  body {
+      padding: 25px;
+  }
+
+  .Game_title {
+      font-size: 42px;
+  }
+
+  .divs_cont {
+      flex-direction: row;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+  }
+
+  .d_cuadro_p {
+      font-size: 17px;
+  }
+
+  .div_stats_p {
+      width: 360px;
+  }
+
+  .div_sig_tur {
+      width: 300px;
+  }
+
+  .B_P_T {
+      font-size: 17px;
+  }
+}

@@ -1,0 +1,83 @@
+:root {
+  --M_R_C: 255; --M_G_C: 255; --M_B_C: 0;
+  --C_R_C: 60; --C_G_C: 30; --C_B_C: 255;
+  --Q_R_C: 35; --Q_G_C: 255; --Q_B_C: 70;
+  --P_R_C: 255; --P_G_C: 40; --P_B_C: 193;
+  --S_R_C: 123; --S_G_C: 255; --S_B_C: 250;
+  --Ca_R_C: 65; --Ca_G_C: 90; --Ca_B_C: 255;
+  --Cia_R_C: 255; --Cia_G_C: 120; --Cia_B_C: 65;
+  --Ch_R_C: 255; --Ch_G_C: 0; --Ch_B_C: 0;
+  --Ms_R_C: 255; --Ms_G_C: 255; --Ms_B_C: 255;
+}
+
+.Moneda_Color {
+  color: rgb(
+      var(--M_R_C),
+      var(--M_G_C),
+      var(--M_B_C)
+  );
+}
+
+.Chirio_Color {
+  color: rgb(
+      var(--C_R_C),
+      var(--C_G_C),
+      var(--C_B_C)
+  );
+}
+
+.Quino_Color {
+  color: rgb(
+      var(--Q_R_C),
+      var(--Q_G_C),
+      var(--Q_B_C)
+  );
+}
+
+.Pintilina_Color {
+  color: rgb(
+      var(--P_R_C),
+      var(--P_G_C),
+      var(--P_B_C)
+  );
+}
+
+.Sirilinia_Color {
+  color: rgb(
+      var(--S_R_C),
+      var(--S_G_C),
+      var(--S_B_C)
+  );
+}
+
+.Cristilina_Color {
+  color: rgb(
+      var(--Ca_R_C),
+      var(--Ca_G_C),
+      var(--Ca_B_C)
+  );
+}
+
+.Crintilinia_Color {
+  color: rgb(
+      var(--Cia_R_C),
+      var(--Cia_G_C),
+      var(--Cia_B_C)
+  );
+}
+
+.Chibicoin_Color {
+  color: rgb(
+      var(--Ch_R_C),
+      var(--Ch_G_C),
+      var(--Ch_B_C)
+  );
+}
+
+.Moneda_secreta_Color {
+  color: rgb(
+      var(--Ms_R_C),
+      var(--Ms_G_C),
+      var(--Ms_B_C)
+  );
+}

@@ -1,0 +1,23 @@
+@media (max-width: 400px) {
+
+  body {
+      padding: 8px;
+  }
+
+  .Game_title {
+      font-size: 28px;
+  }
+
+  .d_Pantalla {
+      padding: 6px;
+  }
+
+  .d_cuadro_p {
+      padding: 15px;
+  }
+
+  .B_P_T {
+      width: 100%;
+      max-width: 180px;
+  }
+}

@@ -1,0 +1,11 @@
+.D_Tiempo_Actual {
+  background-color: #f34790;
+  color: #ffffff;
+  border-radius: 4px;
+  font-family: Silkscreen;
+  font-size: 17px;
+}
+.summ_Tiempo {
+  color: #48039e;
+  font-size: 20px;
+}

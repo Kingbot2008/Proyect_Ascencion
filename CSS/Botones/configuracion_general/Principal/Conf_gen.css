@@ -1,0 +1,23 @@
+button {
+  cursor: pointer;
+}
+
+button {
+  transition: transform 0.15s ease,
+          box-shadow 0.2s ease,
+          filter 0.2s ease;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+@media (min-width: 700px) {
+  .botones {
+    grid-template-columns: repeat(4, 1rf);
+  }
+}
